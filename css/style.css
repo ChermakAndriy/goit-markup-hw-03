@@ -1,0 +1,135 @@
+/* -------COMMON STYLES------ */
+
+body {
+    font-family: roboto, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    background-color: #fff;
+    color: #434455;
+}
+
+ul {
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+button {
+    cursor: pointer;
+}
+
+
+/* -------HEADER------ */
+
+
+.logo {
+    font-family: Raleway, sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.16;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+}
+
+.header-logo {
+    color: #2E2F42;
+}
+
+.logo-span {
+    color: #4D5AE5;
+}
+
+.header-list {
+    font-weight: 500;
+}
+
+.header-item-link {
+    color: #2E2F42;
+}
+
+.header-item-link:hover {
+    color: #404BBF;
+}
+
+.header-address-link {
+    color: #2E2F42;
+}
+
+.header-address-link:hover {
+    color: #404BBF;
+}
+/* -------HERO------ */
+
+.hero {
+    background-color: #2E2F42;
+}
+
+.hero-title {
+    color: #fff;
+    font-size: 56px;
+    font-weight: 700;
+    line-height: 1.07;
+    text-align: center;
+}
+
+.hero-button {
+    background-color: #4D5AE5;
+    color: #fff;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    border: none;
+    border-radius: 4px;
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.15);
+}
+
+.hero-button:hover {
+    background-color: #404BBF;
+}
+
+/* -------ADVANTAGES------ */
+
+
+.subtitle {
+    color: #2E2F42;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+
+/* -------TEAM------ */
+
+.team {
+    background-color: #F4F4FD;
+}
+
+.title {
+    color: #2E2F42;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 1.11;
+    text-align: center;
+    text-transform: capitalize;
+}
+
+/* -------PORTFOLIO------ */
+
+
+
+/* -------FOOTER------ */
+
+.footer {
+    background-color: #2E2F42;
+}
+
+.footer-logo {
+    color: #F4F4FD;
+}
+
+.footer-text {
+    color: #F4F4FD;
+}
